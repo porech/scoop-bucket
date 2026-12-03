@@ -1,19 +1,19 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/porech/dwshell/releases/download/v1.4.1/dwshell_1.4.1_windows_amd64.zip",
+            "url": "https://github.com/porech/dwshell/releases/download/v1.4.2/dwshell_1.4.2_windows_amd64.zip",
             "bin": [
                 "dwshell.exe"
             ],
-            "hash": "2babdf8151b0ed7edee9157c5dd893bfde2d0c8387e86e5ac1748988b1033916"
+            "hash": "a8ea8ed6b9ff1d21e8908b1e220814a20e4463301b9e1057829706ebc701d5b2"
         },
         "arm64": {
-            "url": "https://github.com/porech/dwshell/releases/download/v1.4.1/dwshell_1.4.1_windows_arm64.zip",
+            "url": "https://github.com/porech/dwshell/releases/download/v1.4.2/dwshell_1.4.2_windows_arm64.zip",
             "bin": [
                 "dwshell.exe"
             ],
-            "hash": "afc2b4b8c21af9320a315db9df19c26b0fe5f2eeea33ef656720d8318773ee74"
+            "hash": "a23de10ac65f83b81977b10ecddd664f5c22c8082e80cbed4decaf0ad5b7288e"
         }
     },
     "homepage": "https://github.com/porech/dwshell",
